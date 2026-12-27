@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+*.tifxyz/
+*.zarr/
+*.tif
+*.dll
+*.lib
+*.obj
+*.exp
+*.pdb
+*.so
+vendor/
+paths.csv
+sections.png
+fine.png
