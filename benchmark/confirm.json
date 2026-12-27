@@ -1,0 +1,30 @@
+{
+  "coverage": [
+    {
+      "scroll": "PHerc0139",
+      "valid": 255,
+      "excluded_examined": 0,
+      "used": 21
+    },
+    {
+      "scroll": "PHerc0814",
+      "valid": 0,
+      "excluded_examined": 0,
+      "used": 0
+    },
+    {
+      "scroll": "PHerc0172",
+      "valid": 569,
+      "excluded_examined": 55,
+      "used": 21
+    },
+    {
+      "scroll": "PHerc1667",
+      "valid": 3616,
+      "excluded_examined": 16,
+      "used": 21
+    }
+  ],
+  "seconds": 18.0,
+  "peak_bytes": 307855360
+}

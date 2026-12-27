@@ -1,0 +1,8 @@
+{
+  "landmarks": 209,
+  "max_roundtrip_vox": 0.0038074132460929454,
+  "mean_error_vox": 0.2591548419643011,
+  "max_error_vox": 0.9017259233357117,
+  "seconds": 36.40600000007544,
+  "peak_bytes": 150671360
+}
